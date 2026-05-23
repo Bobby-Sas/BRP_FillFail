@@ -10,7 +10,7 @@
 
 This project modernizes a 2008 ArcGIS/Python 2 probabilistic road-fill failure hazard model into a fully open-source Python 3 pipeline. The model identifies road segments at elevated risk of fill-slope failure and debris flow initiation using only a DEM and a road centerline — no soil parameters required.
 
-The modernized pipeline will ultimately feed into a larger Nat Cat modeling workflow (LISEM debris flow simulation → Oasis LMF financial loss modeling). This first phase is the hazard initiation layer only.
+The modernized pipeline will ultimately feed into a loss modeling workflow (LISEM debris flow simulation → Oasis LMF financial loss modeling). This first phase is the hazard initiation layer only.
 
 **Do not deviate from the scientific methodology described in this document.** The statistical parameters are empirically calibrated and must be preserved exactly.
 
