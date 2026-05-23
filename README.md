@@ -60,5 +60,5 @@ Run scripts in order after placing input data in `data/raw/`.
 ## Phase Context
 
 Phase 1 (this repository): Hazard initiation layer only.
-Phase 2: LISEM debris flow runout simulation from Potentially Unstable initiation points.
-Phase 3: Oasis LMF financial loss modeling.
+Phase 2: Debris flow runout simulation.
+Phase 3: Loss modeling.
