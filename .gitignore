@@ -1,0 +1,17 @@
+# Large raster files — download separately per README
+data/raw/*.tif
+data/raw/*.img
+data/raw/brp_centerline_clipped.gpkg
+
+# Processed rasters
+data/processed/*.tif
+
+# Output rasters
+outputs/*.tif
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+BRP_rd_rprj.gpkg

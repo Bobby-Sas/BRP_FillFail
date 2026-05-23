@@ -1,0 +1,10 @@
+geopandas
+rasterio
+rasterstats
+richdem
+numpy
+scipy
+matplotlib
+pandas
+shapely
+pyproj

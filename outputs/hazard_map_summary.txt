@@ -1,0 +1,6 @@
+BRP FillFail Hazard Summary
+Generated: 2026-05-22
+Total sites: 2832
+Potentially Unstable: 374 (13.2%)
+Elevated Risk:        370 (13.1%)
+Stable:               2088 (73.7%)
